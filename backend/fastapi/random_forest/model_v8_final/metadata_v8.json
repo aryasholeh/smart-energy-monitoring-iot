@@ -1,0 +1,108 @@
+{
+  "version": "V8",
+  "model_name": "RF_FULL_LAG",
+  "training_days": [
+    1,
+    2,
+    3
+  ],
+  "training_rows": 2531,
+  "training_sessions": 27,
+  "training_rows_by_day": {
+    "3": 881,
+    "1": 864,
+    "2": 786
+  },
+  "target": "target_energi_10s_kwh",
+  "unit": "kWh",
+  "horizon_seconds": 10,
+  "features": [
+    "voltage",
+    "current",
+    "power",
+    "frequency",
+    "power_factor",
+    "power_lag_1",
+    "power_lag_2",
+    "current_lag_1",
+    "delta_power",
+    "power_rolling_mean_3",
+    "power_rolling_std_3",
+    "device_id",
+    "operating_condition"
+  ],
+  "history_length": 2,
+  "max_history_gap_seconds": 15,
+  "history_gap_policy": "Runtime conservative fallback; not separately validated in V7.",
+  "routes": [
+    {
+      "device_id": "KIPAS-01",
+      "operating_condition": "SPEED_1",
+      "model": "BASELINE_POWER"
+    },
+    {
+      "device_id": "KIPAS-01",
+      "operating_condition": "SPEED_2",
+      "model": "BASELINE_POWER"
+    },
+    {
+      "device_id": "KIPAS-01",
+      "operating_condition": "SPEED_3",
+      "model": "BASELINE_POWER"
+    },
+    {
+      "device_id": "LAMPU-01",
+      "operating_condition": "ON",
+      "model": "BASELINE_POWER"
+    },
+    {
+      "device_id": "MAGIC-COM-02",
+      "operating_condition": "COOK",
+      "model": "BASELINE_POWER"
+    },
+    {
+      "device_id": "MAGIC-COM-02",
+      "operating_condition": "WARM",
+      "model": "BASELINE_POWER"
+    },
+    {
+      "device_id": "MESIN-CUCI-01",
+      "operating_condition": "JEDA_BILAS_MANUAL",
+      "model": "BASELINE_POWER"
+    },
+    {
+      "device_id": "MESIN-CUCI-01",
+      "operating_condition": "SPIN",
+      "model": "BASELINE_POWER"
+    },
+    {
+      "device_id": "MESIN-CUCI-01",
+      "operating_condition": "WASH",
+      "model": "RF_FULL_LAG"
+    }
+  ],
+  "unknown_route": "BASELINE_POWER",
+  "validation_v7": {
+    "MAE_Wh": 0.019029544488860337,
+    "RMSE_Wh": 0.05349026699202726,
+    "R2": 0.9814448100189511,
+    "WAPE_percent": 5.291089057264173,
+    "note": "V7 retrospective internal outer OOF; not a score of the final refitted model."
+  },
+  "model_sha256": "03c765a07ac25801d5187aea53d62616829966bfbe98cf643e22338c0e5de5b7",
+  "dataset_sha256": "f81beb4c947c3d30bc46537b8e7ab1de3057a389d0f6874fb1ad59a8f7c3b211",
+  "v7_selection_sha256": "29280336470d38553e570bf397fee3fb2f2d11c3bd85bbef9bcbecc5b080f98e",
+  "v7_oof_sha256": "00a8a6077043dfa4b86f678fcf54d63c3a53b6f92f525dbae3daf55039625895",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "joblib_version": "1.6.0",
+  "python_version": "3.13.3",
+  "parameters": {
+    "n_estimators": 300,
+    "max_features": 1.0,
+    "min_samples_leaf": 2,
+    "random_state": 42
+  },
+  "status": "trained on all three days; no independent final test; not integrated into FastAPI"
+}

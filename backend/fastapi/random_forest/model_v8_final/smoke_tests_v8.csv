@@ -1,0 +1,11 @@
+test,actual,expected,passed
+RF valid,RF_FULL_LAG,RF_FULL_LAG,True
+warm-up,WARMUP_HISTORY,WARMUP_HISTORY,True
+session mismatch,SESSION_OR_CONDITION_CHANGED,SESSION_OR_CONDITION_CHANGED,True
+future or duplicate timestamp,HISTORY_NOT_STRICTLY_IN_PAST,HISTORY_NOT_STRICTLY_IN_PAST,True
+history gap,HISTORY_GAP_TOO_LARGE,HISTORY_GAP_TOO_LARGE,True
+known baseline,KNOWN_BASELINE_ROUTE,KNOWN_BASELINE_ROUTE,True
+unknown condition,UNKNOWN_DEVICE_OR_CONDITION,UNKNOWN_DEVICE_OR_CONDITION,True
+missing current RF feature,INVALID_RF_FEATURES,INVALID_RF_FEATURES,True
+negative power rejected,True,True,True
+reload prediction parity,True,True,True
