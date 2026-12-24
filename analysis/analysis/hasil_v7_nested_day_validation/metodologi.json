@@ -1,0 +1,17 @@
+{
+  "dataset": "C:\\Users\\avita\\OneDrive\\Documents\\Smart-Energy\\backend\\fastapi\\random_forest\\energy_prediction_dataset.csv",
+  "sklearn": "1.9.1",
+  "pandas": "3.1.1",
+  "numpy": "2.5.5",
+  "horizon_detik": 10,
+  "gap_maksimum_detik": 15,
+  "model_primary": "V7_EQUAL_SESSION",
+  "outer": "leave-one-day-out",
+  "inner": "two reciprocal held-out days of the outer training set",
+  "independent_test": false,
+  "chronological_outer_day": 3,
+  "n_estimators": 300,
+  "random_state": 42,
+  "min_samples_leaf": 2,
+  "note": "Retrospective internal validation; all days previously explored; no model deployed."
+}
