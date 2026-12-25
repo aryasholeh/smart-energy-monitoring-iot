@@ -64,22 +64,46 @@ Pengumpulan data dilakukan selama tiga hari dan perangkat diukur secara berganti
 
 Interval pengiriman firmware adalah nominal 10 detik. Interval aktual antarrekaman dapat berbeda; proses pembentukan target memperhitungkan waktu aktual dan batas celah data yang ditetapkan pada prosedur pemodelan.
 
-## Struktur repositori
+## Struktur Repositori
 
 ```text
 smart-energy-monitoring-iot/
 ├── README.md
 ├── .gitignore
-├── firmware/                 # Sketch ESP32 dan konfigurasi contoh
+├── firmware/
+│   └── Smart_Energy_MQTT/
+│       ├── Smart_Energy_MQTT.ino
+│       └── README.md
 ├── backend/
-│   ├── fastapi/              # Aplikasi FastAPI, MQTT client, database, API
-│   └── model/                # Model final yang memang digunakan backend
-├── dashboard/                # Aplikasi Laravel
-├── dataset/
-│   ├── initial/              # Dataset CSV awal yang digunakan penelitian
-│   └── processed/            # Dataset turunan / sampel siap model
-└── analysis/                 # Skrip pembentukan fitur, validasi, dan evaluasi
+│   └── fastapi/
+│       ├── main.py
+│       ├── database.py
+│       ├── models.py
+│       ├── schemas.py
+│       ├── mqtt_client.py
+│       ├── prediction_v8_api.py
+│       ├── dashboard_v8.py
+│       ├── migration_v8.sql
+│       ├── requirements.txt
+│       ├── README.md
+│       └── random_forest/
+│           ├── README.md
+│           ├── energy_prediction_dataset.csv
+│           ├── experiment_v7_nested_day_validation.py
+│           ├── predict_energy_v8.py
+│           ├── train_model.py
+│           ├── train_model_v8_final.py
+│           ├── hasil_v7_nested_day_validation/
+│           ├── model/
+│           └── model_v8_final/
+├── dashboard/
+│   └── Aplikasi Laravel
+└── frontend/
+    ├── README.md
+    └── index.html
 ```
+
+Struktur di atas menggambarkan komponen utama yang telah disiapkan dalam repositori. Isi subdirektori dapat dilihat langsung pada masing-masing folder.
 
 Simpan file pada direktori yang sesuai. Jangan mengunggah folder lingkungan virtual, dependensi hasil instalasi, cache, kredensial, atau data yang tidak diperlukan.
 
