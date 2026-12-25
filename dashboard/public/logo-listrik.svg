@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" role="img" aria-labelledby="title">
+  <title id="title">Logo Listrik</title>
+  <path d="M49 19h43L66 46h25L48 89l14-31H39l10-18" fill="none" stroke="#f47721" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <g fill="#f47721" transform="rotate(20 49 34)">
+    <rect x="42" y="27" width="14" height="14" rx="2"/>
+    <path d="M45 27v-7m8 7v-7" fill="none" stroke="#f47721" stroke-linecap="round" stroke-width="4"/>
+  </g>
+</svg>
