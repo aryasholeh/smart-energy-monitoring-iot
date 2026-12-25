@@ -4,7 +4,7 @@ Repositori ini berisi kode dan artefak penelitian Tugas Akhir **Rancang Bangun S
 
 Sistem mengukur parameter listrik empat perangkat rumah tangga secara bergantian, mengirimkan data melalui MQTT, menyimpannya pada PostgreSQL, menampilkan hasil monitoring melalui dashboard Laravel, dan menyediakan estimasi energi untuk horizon 10 detik berikutnya melalui layanan FastAPI.
 
-> **Status repositori:** ini adalah kerangka repositori. Masukkan source code, dataset, model, dan skrip penelitian yang benar-benar digunakan ke direktori terkait. Jangan mengisi placeholder dengan kode atau hasil yang belum diverifikasi.
+> **Status repositori:** repositori ini berisi source code, firmware ESP32, backend FastAPI, dashboard Laravel, frontend dashboard, dataset, serta artefak dan skrip pengembangan model Random Forest. Beberapa konfigurasi lingkungan tetap perlu disesuaikan sebelum sistem dijalankan.
 
 ## Fitur dan ruang lingkup
 
