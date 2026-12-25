@@ -229,6 +229,17 @@ Sebelum repositori dibuat publik:
 
 Cantumkan sumber pustaka yang mendukung protokol, perangkat, library, framework, dan metode yang digunakan. Periksa lisensi masing-masing library serta ketentuan penggunaan dataset sebelum redistribusi.
 
-## Status pengembangan
+## Status Pengembangan
 
-Repositori ini perlu dilengkapi dengan source code aktual dan file dependency yang telah diverifikasi. Informasi yang belum dipastikan sengaja tidak diberi nama file atau perintah eksekusi fiktif.
+Implementasi utama sistem telah tersedia dalam repositori, mencakup:
+
+- Firmware ESP32 dengan sensor PZEM-004T dan komunikasi MQTT.
+- Backend FastAPI untuk penerimaan data sensor, penyimpanan, monitoring, dan layanan prediksi.
+- Dashboard Laravel dan frontend monitoring.
+- Dataset penelitian dan script pengembangan Random Forest.
+- Hasil evaluasi Nested Leave-One-Day-Out V7.
+- Artefak model Random Forest versi sebelumnya dan model final V8.
+
+Model V8 menggunakan Random Forest pada kondisi MESIN-CUCI-01 dengan kondisi WASH apabila persyaratan riwayat pembacaan terpenuhi. Kondisi operasi lainnya menggunakan Baseline Power sesuai konfigurasi model.
+
+Evaluasi V7 merupakan validasi internal retrospektif, bukan pengujian independen terhadap model final V8. Pengembangan dan pengujian lanjutan masih dapat dilakukan untuk meningkatkan sistem.
